@@ -1,0 +1,4 @@
+=== Hasil Evaluasi Model Random Forest ===
+Akurasi Training: 1.0000
+Akurasi Testing : 0.7489
+ROC AUC Score   : 0.8192
